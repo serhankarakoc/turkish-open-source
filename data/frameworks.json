@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generated_at": "2026-11-28T11:11:09Z",
+  "generated_at": "2026-11-29T11:15:55Z",
   "frameworks": [
     {
       "name": "ABP Framework",
@@ -8,7 +8,7 @@
       "category": "application-framework",
       "github": "https://github.com/abpframework/abp",
       "website": "https://abp.io",
-      "stars": 14475,
+      "stars": 14472,
       "license": "LGPL-3.0",
       "country_evidence": [
         {
@@ -43,11 +43,11 @@
         "multi-tenancy",
         "saas"
       ],
-      "last_commit": "2026-11-27T10:36:45Z",
+      "last_commit": "2026-11-29T06:30:00Z",
       "last_release": "2026-11-19T10:16:59Z",
       "created_at": "2016-12-03T22:56:24Z",
-      "updated_at": "2026-11-28T06:42:41Z",
-      "scanned_at": "2026-11-28T11:11:09Z"
+      "updated_at": "2026-11-29T08:06:59Z",
+      "scanned_at": "2026-11-29T11:15:55Z"
     },
     {
       "name": "ASP.NET Boilerplate",
@@ -93,7 +93,7 @@
       "last_release": "2026-10-13T06:17:29Z",
       "created_at": "2013-08-18T20:45:08Z",
       "updated_at": "2026-11-28T00:00:41Z",
-      "scanned_at": "2026-11-28T11:11:09Z"
+      "scanned_at": "2026-11-29T11:15:55Z"
     },
     {
       "name": "SAHI",
@@ -115,7 +115,7 @@
       "github_repo": "sahi",
       "country_score": 40,
       "forks": 795,
-      "open_issues": 2,
+      "open_issues": 4,
       "watchers": 46,
       "default_branch": "main",
       "description": "Framework agnostic sliced/tiled inference + interactive ui + error analysis plots",
@@ -145,7 +145,7 @@
       "last_release": "2026-11-24T09:17:41Z",
       "created_at": "2021-01-30T12:54:53Z",
       "updated_at": "2026-11-25T15:22:53Z",
-      "scanned_at": "2026-11-28T11:11:09Z"
+      "scanned_at": "2026-11-29T11:15:55Z"
     },
     {
       "name": "PuzzleJS",
@@ -186,7 +186,7 @@
       "last_release": "2019-08-01T07:01:17Z",
       "created_at": "2018-03-24T14:54:50Z",
       "updated_at": "2026-11-25T10:25:50Z",
-      "scanned_at": "2026-11-28T11:11:09Z"
+      "scanned_at": "2026-11-29T11:15:55Z"
     },
     {
       "name": "VoltranJS",
@@ -226,7 +226,7 @@
       "last_release": "2026-03-26T08:30:59Z",
       "created_at": "2020-12-29T14:12:45Z",
       "updated_at": "2026-11-19T22:04:59Z",
-      "scanned_at": "2026-11-28T11:11:09Z"
+      "scanned_at": "2026-11-29T11:15:55Z"
     },
     {
       "name": "Stove",
@@ -264,7 +264,7 @@
       "last_release": "2026-11-13T09:49:57Z",
       "created_at": "2023-01-18T13:03:34Z",
       "updated_at": "2026-11-26T19:24:37Z",
-      "scanned_at": "2026-11-28T11:11:09Z"
+      "scanned_at": "2026-11-29T11:15:55Z"
     },
     {
       "name": "PrimeFaces",
@@ -286,15 +286,15 @@
       "github_repo": "primefaces",
       "country_score": 40,
       "forks": 803,
-      "open_issues": 41,
+      "open_issues": 44,
       "watchers": 123,
       "default_branch": "master",
       "description": "Ultimate Component Suite for Jakarta Faces",
-      "last_commit": "2026-11-27T17:40:20Z",
+      "last_commit": "2026-11-28T14:28:27Z",
       "last_release": "2026-11-25T18:43:52Z",
       "created_at": "2015-04-11T09:48:53Z",
       "updated_at": "2026-11-21T10:14:28Z",
-      "scanned_at": "2026-11-28T11:11:09Z"
+      "scanned_at": "2026-11-29T11:15:55Z"
     },
     {
       "name": "Kemal",
@@ -336,7 +336,7 @@
       "last_release": "2026-10-17T11:31:14Z",
       "created_at": "2015-10-23T16:56:29Z",
       "updated_at": "2026-11-26T19:24:34Z",
-      "scanned_at": "2026-11-28T11:11:09Z"
+      "scanned_at": "2026-11-29T11:15:55Z"
     },
     {
       "name": "ZN Framework",
@@ -371,7 +371,7 @@
       "last_release": "2026-10-02T16:36:01Z",
       "created_at": "2015-03-28T12:26:26Z",
       "updated_at": "2026-10-05T12:47:43Z",
-      "scanned_at": "2026-11-28T11:11:09Z"
+      "scanned_at": "2026-11-29T11:15:55Z"
     },
     {
       "name": "ZATRANO",
@@ -406,7 +406,7 @@
       "last_release": "2026-10-16T15:27:58Z",
       "created_at": "2026-08-01T10:37:35Z",
       "updated_at": "2026-10-16T15:22:52Z",
-      "scanned_at": "2026-11-28T11:11:09Z"
+      "scanned_at": "2026-11-29T11:15:55Z"
     }
   ]
 }
